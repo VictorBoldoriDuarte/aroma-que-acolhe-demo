@@ -1,0 +1,8 @@
+:HL["/aroma-que-acolhe-demo/_next/static/chunks/36_vnjg9x5ed3.css","style"]
+:HL["/aroma-que-acolhe-demo/_next/static/chunks/1hlsk83fol4om.css","style"]
+:HL["/aroma-que-acolhe-demo/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/aroma-que-acolhe-demo/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"vela-chocolate","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"produto","h":262208,"c":"$Q2"}]]
+0:{"b":"zCj7671qweX6vcAmL2Pil","t":{"t":{"s":"","h":262164,"c":"$Q1"}}}

@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/aroma-que-acolhe-demo/_next/static/chunks/3kd0gwfm-w7nu.js"
+4:"/aroma-que-acolhe-demo/_next/static/chunks/1vkhqn0mga-m2.js"
+5:"/aroma-que-acolhe-demo/_next/static/chunks/3llc3p19nh4ig.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:I[22016,["$3","$4","$5"],""]
+d:I[85437,["$3","$4","$5"],"Image"]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap editorial-page","children":[["$","div",null,{"className":"breadcrumbs","children":[["$","$Lc",null,{"href":"/","children":"Início"}],["$","span",null,{"children":"/"}],"Nossa história"]}],["$","div",null,{"className":"editorial-grid","children":[["$","div",null,{"className":"editorial-image","children":["$","$Ld",null,{"src":"/images/story.webp","alt":"Velas artesanais da Aroma Que Acolhe","fill":true,"sizes":"(max-width: 768px) 100vw, 50vw"}]}],["$","div",null,{"children":[["$","p",null,{"children":"Nossa essência"}],["$","h1",null,{"children":"Um aroma que acolhe quem chega."}],["$","p",null,{"children":"A Aroma Que Acolhe nasceu de uma conversa com Deus e hoje ganha forma em cada detalhe."}],["$","p",null,{"children":"Criamos velas e aromatizadores para transformar o lar em um refúgio de calma, trazendo leveza, tranquilidade e identidade para cada ambiente."}],["$","p",null,{"children":"Acreditamos no cuidado que se sente. Na luz que torna uma noite especial. No perfume que faz uma casa se transformar em lar."}],["$","p",null,{"children":"Também acolhemos quem deseja criar com as próprias mãos, oferecendo insumos e materiais para a fabricação artesanal."}],["$","p",null,{"children":"Feito à mão para fazer parte dos seus momentos."}],["$","$Lc",null,{"className":"button","href":"/produtos","children":"Conhecer nossas criações"}]]}]]}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"nossa-historia","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nossa história | Aroma Que Acolhe"}],["$","meta","1",{"name":"description","content":"Conheça a história da Aroma que Acolhe e suas criações artesanais."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Aroma Que Acolhe"}],["$","meta","4",{"property":"og:description","content":"Luz, aroma e aconchego."}],["$","meta","5",{"property":"og:locale","content":"pt_BR"}],["$","meta","6",{"property":"og:image","content":"https://victorboldoriduarte.github.io/aroma-que-acolhe-demo/images/hero.webp"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Aroma Que Acolhe"}],["$","meta","10",{"name":"twitter:description","content":"Produtos aromáticos, presentes e lembranças artesanais."}],["$","meta","11",{"name":"twitter:image","content":"https://victorboldoriduarte.github.io/aroma-que-acolhe-demo/images/hero.webp"}],["$","link","12",{"rel":"icon","href":"/aroma-que-acolhe-demo/icon.svg"}],["$","$L16","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"u":"$@18","b":"zCj7671qweX6vcAmL2Pil"}
+10:null
+18:true
+a:300
+a:C
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"

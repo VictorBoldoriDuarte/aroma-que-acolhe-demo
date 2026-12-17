@@ -1,0 +1,31 @@
+2:"$Sreact.fragment"
+3:"/aroma-que-acolhe-demo/_next/static/chunks/3kd0gwfm-w7nu.js"
+4:"/aroma-que-acolhe-demo/_next/static/chunks/1vkhqn0mga-m2.js"
+5:"/aroma-que-acolhe-demo/_next/static/chunks/3llc3p19nh4ig.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/aroma-que-acolhe-demo/_next/static/chunks/1cmpi75qmst0u.js"
+f:"/aroma-que-acolhe-demo/_next/static/chunks/3_4vw859cjzzy.js"
+10:I[15387,["$3","$4","$5","$e","$f"],"ProductDetail"]
+11:I[97367,["$3","$4","$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5"],"$17"]
+19:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L10",null,{"product":{"id":"vela-arvore","slug":"vela-arvore","sku":"AQA-014","name":"Trio Natal Encantado","category":"Kits e presentes","description":"Trio Natal Encantado: um detalhe feito com cuidado para perfumar, decorar e acolher.","price":8990,"cost":0,"stock":18,"minStock":3,"images":["/images/arvore.webp"],"fragrance":"Pinheiro","family":"Herbal","intensity":"Moderada","rooms":["Sala","Escritório","Área de convivência","Presente"],"sensations":["Aconchego","Sofisticação"],"size":"3 peças","weight":0.3,"width":12,"height":14,"length":12,"productionDays":7,"featured":false,"active":true,"createdAt":"2026-12-14T00:00:00.000Z","demo":true,"personalized":false,"minQuantity":1,"sizes":["3 peças","Pequeno","Médio","Grande"],"models":["Modelo da foto","Combinar no atendimento"],"fragrances":["Pinheiro","Lavanda","Café","Baunilha","Laranja","Combinar no atendimento"],"allowBackorder":true,"quoteOnly":false}}],[["$","script","script-0",{"src":"/aroma-que-acolhe-demo/_next/static/chunks/1cmpi75qmst0u.js","async":true}],["$","script","script-1",{"src":"/aroma-que-acolhe-demo/_next/static/chunks/3_4vw859cjzzy.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"vela-arvore","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"produto","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262164,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Trio Natal Encantado | Aroma Que Acolhe"}],["$","meta","1",{"name":"description","content":"Trio Natal Encantado: um detalhe feito com cuidado para perfumar, decorar e acolher."}],["$","meta","2",{"property":"og:title","content":"Trio Natal Encantado | Aroma Que Acolhe"}],["$","meta","3",{"property":"og:description","content":"Trio Natal Encantado: um detalhe feito com cuidado para perfumar, decorar e acolher."}],["$","meta","4",{"property":"og:image","content":"https://victorboldoriduarte.github.io/aroma-que-acolhe-demo/images/arvore.webp"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Aroma Que Acolhe"}],["$","meta","7",{"name":"twitter:description","content":"Produtos aromáticos, presentes e lembranças artesanais."}],["$","meta","8",{"name":"twitter:image","content":"https://victorboldoriduarte.github.io/aroma-que-acolhe-demo/images/hero.webp"}],["$","link","9",{"rel":"icon","href":"/aroma-que-acolhe-demo/icon.svg"}],["$","$L19","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$a"}},"u":"$@1b","b":"zCj7671qweX6vcAmL2Pil"}
+13:null
+1b:true
+a:300
+a:C
+c:"$undefined"
+8:"$undefined"
+1a:"$undefined"
+14:"$undefined"
